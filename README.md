@@ -59,7 +59,7 @@ Turn PRESETS and the place, the time, your sound and the drums all change togeth
 Get `mysticwolf-8.0.fwsc` from [Releases](../../releases) and install it with [M-Flasher](https://github.com/jvitkauskas/m-flasher). **Make a full backup first:** saved journeys use a part of the memory that other firmwares use too. To leave, install any other firmware the same way, the official one included. At your own risk; not affiliated with M-VAVE.
 
 ## What is tested
-All of version 8 runs in fm1-base's simulator, with button-by-button and random-press tests. It has been installed on a real FM-1 over version 7, where it starts and reports its version. Installing it over the official firmware, and going back, has not been checked yet, so it is a pre-release.
+All of version 8 runs in fm1-base's simulator, with button-by-button and random-press tests. It has been installed on a real FM-1 over version 7, where it starts and reports its version. Its maker has also switched away from Mystic Wolf and back on their own FM-1. Installing it straight over the official V15 has not been checked separately, so it is a beta.
 
 ## About the sounds
 Inspired by wood flutes, drum circles and open country. Everything is made in code: nothing is sampled, the chants are made-up syllables, and no real song, ceremony or recording is imitated.

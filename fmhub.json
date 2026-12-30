@@ -6,5 +6,6 @@
     "synth"
   ],
   "image": "docs/card.png",
-  "color": "#6EE696"
+  "color": "#6EE696",
+  "verify": "hub-0082b433"
 }

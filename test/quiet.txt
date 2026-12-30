@@ -1,0 +1,36 @@
+wait 500
+tapkey w0
+wait 900
+tap PLAY
+wait 2500
+expect sounded 1
+expect layers 9
+turn PRESET 3
+wait 2500
+expect sounded 1
+expect layers 9
+turn PRESET 3
+wait 2500
+expect sounded 1
+expect layers 9
+turn PRESET 3
+wait 2500
+expect sounded 1
+expect layers 9
+turn PRESET 3
+wait 2500
+expect sounded 1
+expect layers 9
+turn PRESET 3
+wait 2500
+expect sounded 1
+expect layers 9
+turn PRESET 3
+wait 2500
+expect sounded 1
+expect layers 9
+turn PRESET 3
+wait 2500
+expect sounded 1
+expect layers 9
+turn PRESET 3

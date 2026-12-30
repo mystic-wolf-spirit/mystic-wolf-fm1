@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "mysticwolf",
+  "name": "Mystic Wolf",
+  "author": "Wolf Spirit",
+  "license": "MPL-2.0",
+  "tagline": "flutes, drums and trippy synths under a turning sky",
+  "description": "Play over living pixel landscapes: wood flutes, plucked strings, chants, drum circles, trippy synths, wolves, buffalo and northern lights. Every white key fits.",
+  "tags": ["synth", "groovebox"],
+  "install": "https://github.com/mystic-wolf-spirit/mystic-wolf-fm1/releases/latest",
+  "source": "https://github.com/mystic-wolf-spirit/mystic-wolf-fm1",
+  "screenshot": "docs/card.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["usb-audio-in", "second-core", "screen-reader"]
+  },
+  "credits": "Built on fm1-base by Charles Vestal and felucca-bsp, from Felucca by Leo Kuroshita (Hugelton Instruments)."
+}

@@ -1,0 +1,176 @@
+# the ways through it, one after the other
+wait 500
+expect intro 1
+tapkey w0
+wait 200
+expect intro 0
+tapkey w4
+expect sounded >0
+tap PLAY
+wait 3000
+expect playing 1
+expect tick >20
+tap FX
+expect layers 8
+tap FX
+expect layers 9
+turn PRESET 1
+expect preset 1
+expect place 8
+turn PRESET -1
+expect preset 0
+turn PRESET -1
+expect preset 23
+turn PRESET 1
+expect preset 0
+turn SELECT 15
+expect inst 18
+tapkey w0
+tapkey w11
+tapkey w13
+wait 900
+turn SELECT 2
+expect inst 1
+turn ALGO -1
+expect tod 5
+press EDIT
+turn ALGO 1
+wait 30
+tap HOME
+release EDIT
+expect place 1
+expect look 1
+press EDIT
+tap HOME
+tap HOME
+release EDIT
+expect look 0
+expect preset 0
+tap GLO
+expect mood 1
+tap SEQ
+expect drum 1
+expect bpm 66
+tap OCT+
+expect oct 1
+tap OCT-
+tap ARP
+wait 50
+expect arp 4
+key w3 down
+wait 400
+key w3 up
+tap ARP
+wait 50
+expect arp 1
+key w0 down
+key w2 down
+wait 1500
+key w0 up
+key w2 up
+tap ARP
+tap ARP
+tap ARP
+expect arp 0
+# the pages: keep a button pressed, turn the knobs
+press ARP
+wait 500
+release ARP
+expect page >0
+expect arp 0
+turn K1 1
+expect arp 4
+expect fl 1
+turn K1 1
+expect fl 2
+turn K2 2
+expect strum 3
+turn K3 3
+expect bass 3
+key w4 down
+wait 1500
+key w4 up
+turn K3 -3
+turn K2 -2
+turn K1 -1
+turn K4 -1
+expect arp 0
+tap ARP
+wait 50
+expect page 0
+expect arp 0
+press GLO
+wait 500
+release GLO
+turn K1 3
+expect layer 3
+key w4 down
+wait 600
+key w4 up
+turn K1 -3
+wait 5500
+expect page 0
+expect mood 1
+# a loop: record, it plays, more on top, erase
+tap REC
+expect rec 1
+wait 300
+tapkey w3
+wait 400
+tapkey w5
+wait 400
+tapkey w7
+wait 200
+expect notes 3
+tap REC
+expect rec 0
+wait 11000
+press EDIT
+turn K1 5
+turn PRESET -3
+release EDIT
+expect vol0 >50
+expect vol4 <50
+# keep it on white key 4, go somewhere else, come back
+press SAVE
+wait 600
+tapkey w3
+release SAVE
+wait 100
+expect slots 8
+tap HOME
+wait 200
+expect notes 3
+press EDIT
+wait 50
+tap REC
+release EDIT
+wait 100
+expect notes 0
+press HOME
+wait 600
+tapkey w3
+release HOME
+wait 200
+expect notes 3
+expect place 1
+expect tod 5
+expect drum 1
+# an empty one changes nothing
+press HOME
+tapkey w9
+release HOME
+wait 100
+expect place 1
+# it keeps itself, and comes back after switching off
+wait 6000
+expect unsaved 0
+reboot
+wait 1500
+expect place 1
+expect notes 3
+expect slots 8
+expect playing 0
+expect ok 1
+expect fps >15
+expect peak_db_max 0

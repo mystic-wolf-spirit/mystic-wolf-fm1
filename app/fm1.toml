@@ -1,0 +1,23 @@
+# Mystic Wolf's build settings (fm1-base's tools/build.py)
+name = "mysticwolf"
+id_prefix = "FM-1_857"         # package identity, every firmware its own (free on thefirmwarehub.com on 2026-12-29)
+usb_manufacturer = "Mystic Wolf"
+usb_product = "Mystic Wolf FM-1"
+usb_serial = true
+toolchain = "open"
+o2 = ["eng.c", "scene.c"]
+ram_layout = "packed"
+cpu2 = true                    # the second core plays the voices
+cpu2_fallback = true
+ble = false
+usb_audio_in = true            # record the FM-1 over USB
+usb_audio_out = false
+credits = "Built on fm1-base by Charles Vestal and felucca-bsp, from Felucca by Leo Kuroshita (Hugelton Instruments)."
+licence = "MPL-2.0"
+tagline = "flutes, drums and trippy synths under a turning sky"
+description = "Play over living pixel landscapes: wood flutes, plucked strings, chants, drum circles, trippy synths, wolves, buffalo and northern lights. Every white key fits."
+tags = ["synth", "groovebox"]
+author = "Wolf Spirit"
+repo = "https://github.com/mystic-wolf-spirit/mystic-wolf-fm1"
+install = "https://github.com/mystic-wolf-spirit/mystic-wolf-fm1/releases/latest"
+screenshot = "docs/card.png"

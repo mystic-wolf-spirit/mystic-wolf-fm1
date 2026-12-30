@@ -1,0 +1,10 @@
+{
+  "what": "Play over living pixel landscapes: 24 worlds on one knob, with flutes, plucked strings, chants, trippy synths, drum circles, wolves and northern lights. Every white key fits. One-key chords, a drone for the left hand and four loop layers.",
+  "displayname": "Mystic Wolf",
+  "author": "Wolf Spirit",
+  "kinds": [
+    "synth"
+  ],
+  "image": "docs/card.png",
+  "color": "#6EE696"
+}
